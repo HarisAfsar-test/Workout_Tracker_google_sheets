@@ -16,7 +16,8 @@ Connects to Google sheets and allows to edit them
 It will ask you to write workout its workout or duration
 after it will send it to sheety to edit your google spreasheet
 <img width="1470" height="935" alt="image" src="https://github.com/user-attachments/assets/906266f9-0d8d-4df0-8edd-17ca7cbd4d82" />
-![Uploading image.png…]()
+<img width="1470" height="949" alt="image" src="https://github.com/user-attachments/assets/028f0d66-b0dc-49d1-8c92-50ea670f71fd" />
+
 
 
 # Libraries 
